@@ -1,0 +1,1 @@
+Description of the editor interface (blocks type and connection rules)
