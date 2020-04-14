@@ -2,7 +2,7 @@ The Coney toolkit is composed of 3 components.
 
 ## Coney Create 
 Coney Create is an intuitive graphical editor for survey designers to build the survey in the form of a conversation. 
-This editor allows you to design a questionnaire in a “hyper-textual” fashion by connecting blocks that represents the texts, the questions and the answers of your conversation. The resulting conversation structure is an acyclic graph in which the conversation can follow different flows according to the different options of closed answers. At design time, the survey designer has to define all the possible branches and, at compilation time, the respondents will experience only the branches selected by the answers given.
+This editor allows to design a questionnaire in a “hyper-textual” fashion by connecting blocks that represents the texts, the questions and the answers of your conversation. The resulting conversation structure is an acyclic graph in which the conversation can follow different flows according to the different options of closed answers. At design time, the survey designer has to define all the possible branches and, at compilation time, the respondents will experience only the branches selected by the answers given.
 
 Go to section [1. Creating a new conversation](https://github.com/cefriel/coney/wiki/1.-Creating-a-new-conversation) for more details on how to create a new conversation.
 
