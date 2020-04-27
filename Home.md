@@ -15,4 +15,4 @@ Coney Inspect offers a quick way to visualize data collected through different c
 Go to section [3. Monitoring and exporting results](https://github.com/cefriel/coney/wiki/3.-Monitoring-and-exporting-results) for more details on the dashboard interface. 
 
 ## Coney Chat
-Coney Chat is the component in which the survey is administered to final users is displayed. The survey is visualized in a chat-like format, simulating the chat with a real person. 
+Coney Chat is the component in which the survey administered to final users is displayed. The survey is visualized in a chat-like format, simulating the chat with a real person. 
